@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルなWebメモ帳</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Webメモ帳</h1>
+        <div class="memo-list">
+            <select id="memo-select">
+                <option value="">新しいメモを作成</option>
+            </select>
+            <button id="load-memo">読み込み</button>
+            <button id="delete-memo">削除</button>
+        </div>
+        <textarea id="memo" placeholder="ここにメモを入力してください..."></textarea>
+        <div class="buttons">
+            <button id="save">保存</button>
+            <button id="new-memo">新規作成</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
